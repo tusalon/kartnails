@@ -1,6 +1,6 @@
 // sw.js - Service Worker para Kart Nails
 
-const CACHE_NAME = 'kartnails-v1';
+const CACHE_NAME = 'kartnails-v29';
 const urlsToCache = [
   '/kartnails/',
   '/kartnails/index.html',
