@@ -1,6 +1,6 @@
 // sw.js - Service Worker para Kart Nails
 
-const CACHE_NAME = 'kartnails-v29';
+const CACHE_NAME = 'kartnails-v47';
 const urlsToCache = [
   '/kartnails/',
   '/kartnails/index.html',
@@ -17,7 +17,14 @@ const urlsToCache = [
   '/kartnails/icons/icon-152x152.png',
   '/kartnails/icons/icon-192x192.png',
   '/kartnails/icons/icon-384x384.png',
-  '/kartnails/icons/icon-512x512.png'
+  '/kartnails/icons/icon-512x512.png',
+  '/kartnails/vendor/react.production.min.js',
+  '/kartnails/vendor/react-dom.production.min.js',
+  '/kartnails/vendor/babel.min.js',
+  '/kartnails/vendor/bcrypt.min.js',
+  '/kartnails/vendor/tailwind-browser.js',
+  '/kartnails/vendor/lucide/lucide.css',
+  '/kartnails/vendor/lucide/lucide.woff2'
 ];
 
 // ============================================
